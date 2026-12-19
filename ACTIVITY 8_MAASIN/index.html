@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project 8 - Media Table</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1>Media Library</h1>
+
+    <table class="media-table">
+      <thead>
+        <tr>
+          <th scope="col">Title</th>
+          <th scope="col">Audio / Video</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Change "Title" below to the title/category you want to display. -->
+        <tr>
+          <th scope="row">My Music</th>
+          <td class="media-list">
+            <!-- AUDIO:
+                 1. Change the words between the button tags (Audio 1, etc.).
+                 2. Change the file path in data-src to your audio filename.
+                 Example: data-src="media/audio/my-song.mp3"
+            -->
+             <button class="media-word" type="button"
+              data-type="audio" data-src="media/audio/Beat It - Chris Brown.mp3">Beat It - Chris Brown</button>
+
+            <button class="media-word" type="button"
+              data-type="audio" data-src="media/audio/Main Chick - Chris Brown.mp3">Main Chick - Chris Brown</button>
+
+            <button class="media-word" type="button"
+              data-type="audio" data-src="media/audio/Into You X Bye - Ariana Grande.mp3">Into You X Bye - Ariana Grande</button>
+          </td>
+        </tr>
+
+        <!-- Change "Title" below to the title/category you want to display. -->
+        <tr>
+          <th scope="row">Amazing Vids</th>
+          <td class="media-list">
+            <!-- VIDEO:
+                 1. Change the words between the button tags (Video 1, etc.).
+                 2. Change the file path in data-src to your video filename.
+                 Example: data-src="media/video/my-video.mp4"
+                 The browser's video controls include a Fullscreen button.
+            -->
+            <button class="media-word" type="button"
+              data-type="video" data-src="media/video/Bambam ila ssob.mp4">Bambam ila ssob</button>
+
+            <button class="media-word" type="button"
+              data-type="video" data-src="media/video/Sleeping handsomes.mp4">Sleeping handsomes</button>
+
+            <button class="media-word" type="button"
+              data-type="video" data-src="media/video/Blowing.mp4">Blowing</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <!-- The dialog is reused for both audio and video. JavaScript changes its position. -->
+  <dialog id="mediaDialog" class="media-dialog">
+    <div class="dialog-header">
+      <h2 id="dialogTitle">Now playing</h2>
+      <button id="closeDialog" class="close-button" type="button"
+        aria-label="Close popup">×</button>
+    </div>
+    <div id="playerArea" class="player-area"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
